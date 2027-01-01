@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111b30">
+  <title>Legal State Engine · Regulatory workspace</title>
+  <link rel="stylesheet" href="/theme.css">
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true">
+  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></symbol>
+  <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6c-3-2-6-2-9-1v13c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1zM12 6v13"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6zM14 3v6h5M9 13h7M9 17h5"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3 8-8 11-5-3-8-6-8-11V5zM8 12l3 3 5-6"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v6M12 17h.01"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 2l2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5z"/></symbol>
+  <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V3m-5 5 5-5 5 5M4 16v5h16v-5"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20h16M7 16v-5m5 5V5m5 11V8"/></symbol>
+</svg>
+<div class="shell">
+  <aside class="sidebar">
+    <a class="brand" href="#dashboard" aria-label="Legal State Engine home">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M5 14 20 5l15 9-15 9z"/><path d="m5 20 15 9 15-9M5 26l15 9 15-9"/></svg></span>
+      <span>Legal State <b>Engine</b><small>Regulatory workspace</small></span>
+    </a>
+    <div class="nav-label">Workspace</div>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#dashboard"><svg class="icon"><use href="#i-grid"/></svg>Overview</a>
+      <a href="#assessment"><svg class="icon"><use href="#i-target"/></svg>New assessment</a>
+      <a href="#report"><svg class="icon"><use href="#i-file"/></svg>Impact report</a>
+      <a href="#sources"><svg class="icon"><use href="#i-book"/></svg>Legal sources</a>
+      <a href="#history"><svg class="icon"><use href="#i-clock"/></svg>Report history</a>
+    </nav>
+    <div class="sidebar-bottom"><span class="scope-dot"></span><div><b>India workspace</b><small>DPDP Act 2023 · Rules 2025</small></div></div>
+  </aside>
+  <main class="main">
+    <header class="topbar">
+      <div class="breadcrumb"><span>Workspace</span><span class="crumb-divider">/</span><strong id="currentPage">Overview</strong></div>
+      <div class="topbar-right"><span class="region"><span class="region-flag">IN</span> India</span><span class="connection" id="apiStatus"><i class="dot"></i><span id="apiStatusText">Connecting</span></span></div>
+    </header>
+    <section class="view" id="dashboard" data-title="Overview">
+      <div class="page-heading"><div><div class="eyebrow">Regulatory intelligence</div><h1>Workspace overview</h1><p>Your India privacy assessment workspace.</p></div></div>
+      <div class="hero">
+        <div class="hero-copy">
+          <div class="hero-kicker"><svg class="icon"><use href="#i-spark"/></svg> DPDP · RULE 3</div>
+          <h2>Make regulatory<br>impact visible.</h2>
+          <p>Explore your privacy notice, surface evidence and plan your next review in one workspace.</p>
+          <div class="hero-actions"><a class="btn hero-button" href="#assessment">Start assessment <svg class="icon"><use href="#i-arrow"/></svg></a><a class="hero-link" href="#sources">Explore sources</a></div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 460 310" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="plane" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b9f7ff" stop-opacity=".8"/><stop offset=".5" stop-color="#5aabff" stop-opacity=".45"/><stop offset="1" stop-color="#a180ff" stop-opacity=".8"/></linearGradient>
+              <linearGradient id="orbit" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7be9f1"/><stop offset="1" stop-color="#aa8aff"/></linearGradient>
+              <radialGradient id="glow"><stop stop-color="#548cff" stop-opacity=".5"/><stop offset="1" stop-color="#548cff" stop-opacity="0"/></radialGradient>
+              <filter id="blur"><feGaussianBlur stdDeviation="12"/></filter>
+            </defs>
+            <ellipse cx="245" cy="160" rx="205" ry="140" fill="url(#glow)"/>
+            <g fill="none" stroke="url(#orbit)" stroke-width="1" opacity=".42" transform="rotate(-15 245 160)">
+              <ellipse cx="245" cy="160" rx="189" ry="89"/><ellipse cx="245" cy="160" rx="164" ry="72"/><ellipse cx="245" cy="160" rx="139" ry="56"/>
+            </g>
+            <ellipse cx="244" cy="242" rx="90" ry="24" fill="#74a8ff" opacity=".4" filter="url(#blur)"/>
+            <g class="art-stack" stroke="#b2e6ff" stroke-width="1.5" stroke-linejoin="round">
+              <path d="M143 204l101-48 104 48-104 50z" fill="#4976e4" fill-opacity=".6"/>
+              <path d="M143 204v9l101 50 104-50v-9M244 254v9" fill="none" opacity=".7"/>
+              <path d="M143 169l101-48 104 48-104 50z" fill="url(#plane)"/>
+              <path d="M143 169v9l101 50 104-50v-9M244 219v9" fill="none" opacity=".8"/>
+              <path d="M143 133l101-48 104 48-104 50z" fill="url(#plane)"/>
+              <path d="M143 133v9l101 50 104-50v-9M244 183v9" fill="none"/>
+              <path d="M191 133l53-25 53 25-53 26z" fill="#90e5fa" fill-opacity=".25"/>
+              <path d="M224 132l20-10 21 10-21 11z" fill="#d3f8ff" fill-opacity=".8"/>
+            </g>
+            <g class="orbit-dots" fill="#92f4ff"><circle cx="74" cy="176" r="4"/><circle cx="386" cy="104" r="5"/><circle cx="350" cy="238" r="3"/></g>
+            <g fill="#d3e5ff" font-family="Segoe UI, sans-serif" font-size="10" letter-spacing="1">
+              <text x="53" y="160">EVIDENCE</text><text x="355" y="88">RULE 3</text><text x="358" y="258">REVIEW</text>
+            </g>
+          </svg>
+        </div>
+      </div>
+      <div class="section-heading"><div><div class="eyebrow">Workspace signals</div><h2>At a glance</h2></div><span class="subtle">Live registry &amp; session</span></div>
+      <div class="stats">
+        <article class="stat"><span class="stat-icon blue"><svg class="icon"><use href="#i-book"/></svg></span><strong id="sourceCount">—</strong><span class="stat-label">Legal sources</span><small>Registry records</small></article>
+        <article class="stat"><span class="stat-icon teal"><svg class="icon"><use href="#i-shield"/></svg></span><strong id="verifiedCount">—</strong><span class="stat-label">Verified sources</span><small>Human review recorded</small></article>
+        <article class="stat"><span class="stat-icon amber"><svg class="icon"><use href="#i-alert"/></svg></span><strong id="unverifiedCount">—</strong><span class="stat-label">Need review</span><small>Pending source review</small></article>
+        <article class="stat"><span class="stat-icon violet"><svg class="icon"><use href="#i-file"/></svg></span><strong id="assessmentCount">—</strong><span class="stat-label">Saved reports</span><small>This browser session</small></article>
+      </div>
+      <div class="overview-bottom">
+        <section class="panel journey"><div class="eyebrow">Your workflow</div><h2>From notice to insight</h2>
+          <div class="journey-step"><span>01</span><div><b>Describe your business</b><small>Set the context for your assessment.</small></div></div>
+          <div class="journey-step"><span>02</span><div><b>Review and upload</b><small>Answer 12 questions and add your notice.</small></div></div>
+          <div class="journey-step"><span>03</span><div><b>Explore your findings</b><small>Review evidence and download your report.</small></div></div>
+        </section>
+        <section class="panel recent"><div class="panel-head"><div><div class="eyebrow">This session</div><h2>Recent reports</h2></div><a class="text-link" href="#history">View history →</a></div><div id="recentReports" class="empty">Loading reports…</div></section>
+      </div>
+    </section>
+    <section class="view" id="assessment" data-title="New assessment" hidden>
+      <div class="page-heading"><div><div class="eyebrow">Guided workflow</div><h1>New assessment</h1><p>Build a preliminary Rule 3 notice assessment.</p></div></div>
+      <div class="assessment-layout">
+        <section class="panel form-panel">
+          <div class="panel-head"><div><h2>Assessment details</h2><p class="desc">Complete each section to generate your report.</p></div><span class="pill">RULE 3</span></div>
+          <div id="errorMessage" class="message error" role="alert"></div><div id="successMessage" class="message success" role="status"></div>
+          <form id="assessmentForm">
+            <div class="section-title"><span class="step">01</span> Business profile</div>
+            <div class="field"><label for="companyName">Company or business name</label><input id="companyName" maxlength="150" placeholder="e.g. ABC Technologies" required></div>
+            <div class="field"><label for="businessType">Business type</label><select id="businessType" required><option value="">Choose a business type</option><option>Technology / Software</option><option>E-commerce / Online marketplace</option><option>Financial services</option><option>Healthcare</option><option>Education</option><option>Retail / Consumer business</option><option>Professional services</option><option>Other</option></select></div>
+            <div class="field"><label for="assessmentDate">Assessment date</label><input type="date" id="assessmentDate" required></div>
+            <div class="field"><label for="website">Website or app URL <em>Optional</em></label><input id="website" type="url" maxlength="500" placeholder="https://example.com"></div>
+            <div class="field"><label for="dataContext">Personal data handled</label><input id="dataContext" maxlength="500" placeholder="e.g. customer email and delivery address"><div class="hint">Describe categories only. Avoid personal information about individuals.</div></div>
+            <select id="provision" hidden><option value="DPDP-RULE-3">DPDP Rules 2025 — Rule 3</option></select><div id="provisionHint" hidden></div><div id="demoNotice" hidden></div>
+            <div id="rule3Questions">
+              <div class="section-title"><span class="step">02</span> Notice checklist</div>
+              <p class="desc">Choose Yes, No or Don't know for each of the 12 prompts.</p>
+              <div id="rule3QuestionList"></div>
+              <div class="notice">Answers are self-reported. Legal state remains UNKNOWN while source and commencement require review.</div>
+            </div>
+            <div class="section-title"><span class="step">03</span> Privacy notice</div>
+            <div class="field"><label for="noticeFile">Upload your notice</label><input id="noticeFile" type="file" accept=".pdf,.docx,.txt" required><div class="hint">PDF, DOCX or UTF-8 TXT · Up to 10 MB. Scanned PDFs need OCR first.</div></div>
+            <div class="notice">Keyword match ≠ legal compliance. Missing keyword ≠ non-compliance. Preliminary results require qualified human legal review.</div>
+            <p class="hint">Original files are discarded after extraction. Metadata and short excerpts are retained with your report for up to 30 days. Your browser session controls access.</p>
+            <button class="btn primary" id="submitButton" type="submit">Generate business impact report →</button>
+          </form>
+        </section>
+        <aside class="panel guidance"><span class="stat-icon violet"><svg class="icon"><use href="#i-target"/></svg></span><h2>Assessment guide</h2><p>Work through your business profile, the Rule 3 checklist and your privacy notice.</p><div class="guide-line">12 checklist prompts</div><div class="guide-line">PDF, DOCX and TXT supported</div><div class="guide-line">Downloadable HTML report</div><div class="notice">Legal conclusions require qualified human review.</div></aside>
+      </div>
+    </section>
+    <section class="view" id="report" data-title="Impact report" hidden>
+      <div class="page-heading"><div><div class="eyebrow">Assessment results</div><h1>Impact report</h1><p>Explore reported answers, evidence and review actions.</p></div></div>
+      <div class="panel" id="reportEmpty"><span class="stat-icon violet"><svg class="icon"><use href="#i-file"/></svg></span><h2>No report selected</h2><p>Start an assessment or open a saved report from history.</p><a class="btn primary" href="#assessment">Start assessment →</a></div>
+      <div id="reportContent" hidden>
+        <section class="panel report-summary">
+          <div class="panel-head"><div><h2>Business impact summary</h2><p class="desc">Preliminary assessment · DPDP Rule 3</p></div><span id="resultBadge" class="tag UNKNOWN">NOT STARTED</span></div>
+          <div class="result-state state-UNKNOWN" id="resultState">—</div><p class="state-explain" id="resultNote"></p>
+          <div class="answer-overview">
+            <div class="eyebrow">Self-reported answers</div>
+            <div class="answer-metrics">
+              <div class="answer-yes"><strong id="answerYes">0</strong><span>Yes</span></div>
+              <div class="answer-no"><strong id="answerNo">0</strong><span>No</span></div>
+              <div class="answer-unknown"><strong id="answerUnknown">0</strong><span>Don't know</span></div>
+            </div>
+            <div class="answer-bar" aria-hidden="true"><i id="barYes"></i><i id="barNo"></i><i id="barUnknown"></i></div>
+          </div>
+          <div class="summary-grid"><div class="summary-item"><strong>Business</strong><span id="companyResult"></span></div><div class="summary-item"><strong>Assessment date</strong><span id="dateResult"></span></div><div class="summary-item"><strong>Area reviewed</strong><span id="provisionResult"></span></div><div class="summary-item"><strong>Source review</strong><span id="verificationResult"></span></div></div>
+          <div class="result-callout"><h3>What does this mean?</h3><p id="meaningResult"></p></div>
+          <div class="report-section"><h3>Next actions</h3><p id="actionResult"></p></div>
+          <div class="report-section"><h3>Commencement status</h3><p id="commencementResult"></p></div>
+          <div class="report-section"><a id="downloadReport" class="btn secondary hidden">Download HTML report</a></div>
+        </section>
+        <section class="panel"><div class="eyebrow">Evidence review</div><h2>Findings and required actions</h2><div id="findingsList" class="empty"></div></section>
+        <section class="panel"><h2>Checklist results</h2><div id="rule3Results" class="empty"></div><div class="report-section"><h3>Information still needed</h3><div id="missingFacts" class="empty"></div></div><div class="report-section"><h3>Assessment evidence</h3><div id="evidenceList" class="empty"></div></div></section>
+      </div>
+    </section>
+    <section class="view" id="sources" data-title="Legal sources" hidden>
+      <div class="page-heading"><div><div class="eyebrow">Source registry</div><h1>Legal sources</h1><p>Inspect recorded legal documents and their review status.</p></div></div>
+      <section class="panel"><div class="panel-head"><h2>Source library</h2><button class="btn secondary" id="refreshSources" type="button">Refresh sources</button></div>
+        <div class="notice">Source records require documented human review. Schema checks do not establish legal accuracy.</div>
+        <div id="sourceMessage" class="message error"></div><div id="sourceCards" class="source-grid"></div><div id="sourceDetails"></div>
+      </section>
+    </section>
+    <section class="view" id="history" data-title="Report history" hidden>
+      <div class="page-heading"><div><div class="eyebrow">Session archive</div><h1>Report history</h1><p>Reopen or delete assessments saved in this browser session.</p></div></div>
+      <section class="panel"><div class="panel-head"><div><h2>Saved assessments</h2><p id="historyCount" class="desc"></p></div><button class="btn secondary" id="refreshHistory" type="button">Refresh</button></div>
+        <div id="historyMessage" class="message error"></div><div class="table-wrap"><table><thead><tr><th>Business</th><th>Area reviewed</th><th>Date</th><th>Legal state</th><th>Source review</th><th>Actions</th></tr></thead><tbody id="historyTable"></tbody></table></div>
+      </section>
+    </section>
+    <footer class="footer"><svg class="icon"><use href="#i-shield"/></svg> Keyword match ≠ legal compliance. Missing keyword ≠ non-compliance. Qualified human legal review is required. <a href="/privacy">Privacy notice</a></footer>
+  </main>
+</div>
+<div id="toast" class="toast" role="status" hidden></div>
+<script src="/app.js"></script>
+<script src="/navigation.js"></script>
+<script src="/workflow.js"></script>
+</body>
+</html>
+

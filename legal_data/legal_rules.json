@@ -1,0 +1,61 @@
+
+{
+  "rules": [
+    {
+      "provision_id": "DEMO-001",
+      "title": "Fictional personal-data processing condition",
+      "legal_version": "DEMO-V1",
+      "source_url": null,
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "commencement": {
+        "status": "UNKNOWN",
+        "commencement_date": null,
+        "notification_reference": null
+      },
+      "verification_status": "UNVERIFIED",
+      "rule_type": "DEMO",
+      "human_review": {
+        "status": "PENDING",
+        "reviewer": null,
+        "reviewed_at": null,
+        "official_source_confirmed": false,
+        "legal_interpretation_confirmed": false
+      },
+      "required_facts": [
+        "processes_personal_data"
+      ],
+      "condition": {
+        "fact": "processes_personal_data",
+        "operator": "EQUALS",
+        "expected_value": true
+      }
+    },
+    {
+      "provision_id": "DPDP-RULE-3",
+      "title": "Notice given by Data Fiduciary to Data Principal",
+      "legal_version": "DPDP-RULES-2025",
+      "source_url": null,
+      "effective_from": null,
+      "effective_until": null,
+      "commencement": {
+        "status": "UNKNOWN",
+        "commencement_date": null,
+        "notification_reference": "G.S.R. 846(E)"
+      },
+      "commencement_source_id": "DPDP-RULES-2025",
+      "commencement_provision": "Rule 3",
+      "verification_status": "UNVERIFIED",
+      "rule_type": "DPDP_RULE",
+      "human_review": {
+        "status": "PENDING",
+        "reviewer": null,
+        "reviewed_at": null,
+        "official_source_confirmed": false,
+        "legal_interpretation_confirmed": false
+      },
+      "required_facts": [],
+      "condition": null
+    }
+  ]
+}

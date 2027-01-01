@@ -1,0 +1,17 @@
+
+# Local secrets and assessment data
+outputs/.session-key
+outputs/assessment_history.json
+outputs/*.tmp
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Never commit credentials or assessment data
+.env
+.env.*
+!.env.example
+outputs/
+*.dump
+*.fernet
+.pgdata/

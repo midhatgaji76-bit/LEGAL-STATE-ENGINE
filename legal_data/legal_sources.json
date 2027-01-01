@@ -1,0 +1,92 @@
+{
+    "sources": [
+        {
+            "source_id": "DPDP-ACT-COMMENCEMENT-2025",
+            "title": "Digital Personal Data Protection Act 2023 - Commencement Notification",
+            "notification_reference": "G.S.R. 843(E)",
+            "notification_date": "2025-11-13",
+            "document_file": "DPDP_Act_Commencement_Notification.pdf",
+            "publication_date": null,
+            "verification_status": "UNVERIFIED",
+            "commencement_schedule": [
+                {
+                    "provisions": [
+                        "Section 1(2)",
+                        "Section 2",
+                        "Sections 18-26",
+                        "Section 35",
+                        "Sections 38-43",
+                        "Section 44(1) and 44(3)"
+                    ],
+                    "trigger": "DATE_OF_PUBLICATION"
+                },
+                {
+                    "provisions": [
+                        "Section 6(9)",
+                        "Section 27(1)(d)"
+                    ],
+                    "trigger": "ONE_YEAR_AFTER_PUBLICATION"
+                },
+                {
+                    "provisions": [
+                        "Sections 3-5",
+                        "Section 6(1)-(8) and 6(10)",
+                        "Sections 7-17",
+                        "Section 27 except 27(1)(d)",
+                        "Sections 28-34",
+                        "Sections 36-37",
+                        "Section 44(2)"
+                    ],
+                    "trigger": "EIGHTEEN_MONTHS_AFTER_PUBLICATION"
+                }
+            ],
+            "human_review": {
+                "status": "PENDING",
+                "reviewer": null,
+                "reviewed_at": null,
+                "official_source_confirmed": false,
+                "legal_interpretation_confirmed": false
+            }
+        },
+        {
+            "source_id": "DPDP-RULES-2025",
+            "title": "Digital Personal Data Protection Rules 2025",
+            "notification_reference": "G.S.R. 846(E)",
+            "notification_date": "2025-11-13",
+            "document_file": "DPDP_Rules_2025.pdf",
+            "recorded_electronic_publication_date": "2025-11-14",
+            "publication_date": null,
+            "verification_status": "NEEDS_REVIEW",
+            "commencement_schedule": [
+                {
+                    "provisions": [
+                        "Rules 1-2",
+                        "Rules 17-21"
+                    ],
+                    "trigger": "DATE_OF_PUBLICATION"
+                },
+                {
+                    "provisions": [
+                        "Rule 4"
+                    ],
+                    "trigger": "ONE_YEAR_AFTER_PUBLICATION"
+                },
+                {
+                    "provisions": [
+                        "Rule 3",
+                        "Rules 5-16",
+                        "Rules 22-23"
+                    ],
+                    "trigger": "EIGHTEEN_MONTHS_AFTER_PUBLICATION"
+                }
+            ],
+            "human_review": {
+                "status": "PENDING",
+                "reviewer": null,
+                "reviewed_at": null,
+                "official_source_confirmed": false,
+                "legal_interpretation_confirmed": false
+            }
+        }
+    ]
+}

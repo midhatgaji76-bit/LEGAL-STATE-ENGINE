@@ -1,0 +1,11 @@
+**
+!Dockerfile
+!requirements.txt
+!src/
+!src/*.py
+!frontend/
+!frontend/*.html
+!frontend/*.js
+!frontend/*.css
+!legal_data/
+!legal_data/*.json
